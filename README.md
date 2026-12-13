@@ -1,5 +1,10 @@
 # Automatism — TIA Portal Projects
 
+<div align="center">
+  <img src="assets/icon.png" alt="automatism Icon" width="128">
+</div>
+
+
 > A collection of Siemens TIA Portal V15.1 (`.ap18`) automation projects — PLC exercises around cameras, drives, and HMI — plus one folder (`synthese`) containing a complete MQTT↔PHP IoT dashboard lab.
 
 The repo is primarily **binary TIA Portal project folders**: each top-level directory is a self-contained TIA project (device/configuration databases, GSD device descriptions, HMI data). The PLC logic itself lives in TIA's internal databases and is not readable as text. The exception is `synthese/`, which additionally ships a working PHP + Python + SQLite web app for monitoring ESP32 sensor nodes over MQTT.
